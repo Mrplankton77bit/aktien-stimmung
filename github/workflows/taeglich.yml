@@ -1,0 +1,26 @@
+name: Stimmung sammeln
+on:
+  schedule:
+    - cron: "0 18 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sammeln:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python sammeln.py
+      - name: Ergebnis speichern
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add stimmung.csv zusammenfassung.txt
+          git commit -m "Stimmung aktualisiert" || echo "nichts Neues"
+          git push
