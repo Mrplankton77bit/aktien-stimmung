@@ -1,8 +1,8 @@
-Durchschnittliche Stimmung der letzten 7 Tage (Stand 2026-12-25):
+Durchschnittliche Stimmung der letzten 7 Tage (Stand 2026-12-28):
 aktie
-SAP.DE    0.367
-AMZN      0.089
+SAP.DE    0.343
+AMZN      0.086
 AAPL      0.083
-GOOGL     0.047
-MSFT      0.028
-SIE.DE    0.027
+GOOGL     0.068
+SIE.DE    0.043
+MSFT     -0.018
